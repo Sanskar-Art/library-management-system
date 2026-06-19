@@ -1,0 +1,7 @@
+target/
+lib/
+.idea/
+*.iml
+.classpath
+.project
+.settings/
